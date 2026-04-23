@@ -1,0 +1,55 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# ── Virtual Environments ──────────────────────────────────────────────────────
+venv/
+env/
+.venv/
+.env/
+ENV/
+spam_env/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Models (large files — use Git LFS or cloud storage) ──────────────────────
+models/distilbert_model/
+models/*.h5
+models/random_forest.pkl
+models/distilbert_ckpt/
+models/bert_logs/
+training.log
+# Keep current model files needed for the app
+# models/*.pkl
+# models/*.csv
+
+# ── Data (original dataset can be re-downloaded) ──────────────────────────────
+data/SMSSpamCollection
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Streamlit ─────────────────────────────────────────────────────────────────
+.streamlit/secrets.toml
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+*.log
+*.tmp
+.pytest_cache/
+htmlcov/
+.coverage
